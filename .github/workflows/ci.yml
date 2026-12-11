@@ -1,0 +1,38 @@
+name: CI - Validacao e Build
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependencias
+        run: npm install
+      - name: Analisar qualidade do codigo
+        run: npm run lint
+      - name: Executar testes automatizados
+        run: npm test
+      - name: Gerar build
+        run: npm run build
+      - name: Armazenar artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: achadinhos-build
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7

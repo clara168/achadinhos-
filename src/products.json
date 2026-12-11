@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Fone Bluetooth Wave",
+    "category": "Tecnologia",
+    "price": 89.9,
+    "oldPrice": 129.9,
+    "badge": "-31%",
+    "description": "Fone sem fio para acompanhar sua rotina com praticidade. Possui estojo de carregamento e design compacto.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 2,
+    "name": "Luminária de Mesa Aura",
+    "category": "Casa",
+    "price": 64.9,
+    "oldPrice": 89.9,
+    "badge": "-28%",
+    "description": "Uma luminária delicada para deixar seu cantinho de estudos ou trabalho mais aconchegante.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 3,
+    "name": "Bolsa Tiracolo Mini",
+    "category": "Moda",
+    "price": 79.9,
+    "oldPrice": 99.9,
+    "badge": "-20%",
+    "description": "Bolsa compacta e versátil para compor produções do dia a dia.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 4,
+    "name": "Kit Skincare Diário",
+    "category": "Beleza",
+    "price": 119.9,
+    "oldPrice": 149.9,
+    "badge": "-20%",
+    "description": "Kit demonstrativo de cuidados diários para sua rotina de beleza.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 5,
+    "name": "Garrafa Térmica Urban",
+    "category": "Acessórios",
+    "price": 54.9,
+    "oldPrice": 74.9,
+    "badge": "-27%",
+    "description": "Garrafa reutilizável para levar sua bebida favorita para qualquer lugar.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 6,
+    "name": "Teclado Compacto",
+    "category": "Tecnologia",
+    "price": 139.9,
+    "oldPrice": 179.9,
+    "badge": "-22%",
+    "description": "Teclado compacto para organizar melhor seu espaço de trabalho.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 7,
+    "name": "Vaso Decorativo Orgânico",
+    "category": "Casa",
+    "price": 42.9,
+    "oldPrice": 59.9,
+    "badge": "-28%",
+    "description": "Peça decorativa para dar personalidade à estante, mesa ou aparador.",
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 8,
+    "name": "Óculos Solar Retrô",
+    "category": "Acessórios",
+    "price": 69.9,
+    "oldPrice": 89.9,
+    "badge": "-22%",
+    "description": "Modelo de inspiração retrô para completar diferentes combinações.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": 9,
+    "name": "Tênis Casual Daily",
+    "category": "Moda",
+    "price": 159.9,
+    "oldPrice": 199.9,
+    "badge": "-20%",
+    "description": "Tênis casual de visual clean para acompanhar a rotina.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"
+  }
+]

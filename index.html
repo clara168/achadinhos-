@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encontre produtos interessantes, ofertas e achadinhos em um só lugar.">
+  <meta name="theme-color" content="#6d4aff">
+  <title>Achadinhos | Encontre sua próxima descoberta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Achadinhos - página inicial">
+      <span class="brand-mark">a.</span><span>achadinhos</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#catalogo">Explorar</a>
+      <a href="#categorias">Categorias</a>
+      <button class="nav-favorites" id="show-favorites" type="button">♡ Favoritos <span id="favorite-count">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> SEU PRÓXIMO ACHADINHO ESTÁ AQUI</span>
+        <h1>Coisas incríveis,<br><span>preços que surpreendem.</span></h1>
+        <p>Explore uma seleção de produtos, descubra novidades e encontre aquele achadinho que estava faltando.</p>
+        <a class="primary-button" href="#catalogo">Explorar produtos <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span>✦</span> Novas descobertas para o seu dia a dia</div>
+      </div>
+      <div class="hero-art" aria-label="Destaque de ofertas">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-card hero-card-back"><span>ACHADO!</span><strong>Seu novo<br>favorito.</strong></div>
+        <div class="hero-card hero-card-front"><span class="hero-spark">✦</span><div class="hero-bag">🛍️</div><strong>Boas escolhas<br>começam aqui.</strong><small>ACHADINHOS • 2026</small></div>
+        <span class="floating-star star-one">✳</span><span class="floating-star star-two">✦</span>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Vantagens">
+      <div><span class="benefit-icon">⌕</span><span><strong>Descubra</strong><small>Produtos selecionados</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><strong>Salve</strong><small>Seus favoritos</small></span></div>
+      <div><span class="benefit-icon">✦</span><span><strong>Compare</strong><small>Encontre bons preços</small></span></div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><span class="section-kicker">VITRINE</span><h2>Encontre seu achadinho</h2><p>Uma seleção especial esperando por você.</p></div>
+        <span class="result-count" id="result-count">Carregando produtos...</span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="search-input"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Buscar produto..." autocomplete="off"><kbd>⌘ K</kbd></label>
+        <label class="sort-control" for="sort-select"><span>Ordenar:</span><select id="sort-select"><option value="featured">Destaques</option><option value="price-asc">Menor preço</option><option value="price-desc">Maior preço</option><option value="name">Nome A–Z</option></select></label>
+      </div>
+
+      <div class="category-row" id="categorias" aria-label="Filtrar por categoria">
+        <button class="category-chip active" data-category="Todos" type="button">Todos</button>
+        <button class="category-chip" data-category="Tecnologia" type="button">Tecnologia</button>
+        <button class="category-chip" data-category="Casa" type="button">Casa</button>
+        <button class="category-chip" data-category="Moda" type="button">Moda</button>
+        <button class="category-chip" data-category="Beleza" type="button">Beleza</button>
+        <button class="category-chip" data-category="Acessórios" type="button">Acessórios</button>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>Nenhum produto encontrado</h3><p>Tente buscar por outro termo ou escolher uma categoria diferente.</p><button id="clear-filters" class="text-button" type="button">Limpar filtros</button></div>
+    </section>
+
+    <section class="promo-banner">
+      <div><span class="section-kicker">UM BOM ACHADO MERECE SER COMPARTILHADO</span><h2>Seu próximo favorito<br>pode estar a um clique.</h2><p>Explore a vitrine e salve os produtos que chamarem sua atenção.</p></div>
+      <div class="promo-decoration">✳</div>
+      <a href="#catalogo" class="promo-link">Ver produtos <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">a.</span><span>achadinhos</span></a><p>Descobertas que fazem sentido para você.</p><small>© 2026 Achadinhos. Projeto acadêmico demonstrativo.</small></footer>
+
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
