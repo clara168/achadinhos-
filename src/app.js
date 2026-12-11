@@ -115,13 +115,29 @@ document.querySelectorAll(".category-chip").forEach((button) => {
   });
 });
 
+
 document.querySelector("#show-favorites").addEventListener("click", (event) => {
   favoritesOnly = !favoritesOnly;
   selectedCategory = "Todos";
-  document.querySelectorAll(".category-chip").forEach((chip) => chip.classList.toggle("active", chip.dataset.category === "Todos"));
+
+  searchInput.value = "";
+
+  document.querySelectorAll(".category-chip").forEach((chip) => {
+    chip.classList.toggle("active", chip.dataset.category === "Todos");
+  });
+
   event.currentTarget.classList.toggle("selected", favoritesOnly);
+  event.currentTarget.setAttribute("aria-pressed", String(favoritesOnly));
+
+
   renderProducts();
+
+  document.querySelector("#catalogo").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
 });
+
 document.querySelector("#clear-filters").addEventListener("click", () => {
   searchInput.value = "";
   selectedCategory = "Todos";
