@@ -140,6 +140,12 @@ document.addEventListener("keydown", (event) => {
     event.preventDefault();
     searchInput.focus();
   }
+
+  if (event.key === "Escape" && document.activeElement === searchInput) {
+    searchInput.value = "";
+    renderProducts();
+    searchInput.blur();
+  }
 });
 
 renderProducts();
